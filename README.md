@@ -320,7 +320,7 @@ OPENAI_API_KEY=your_api_key
 
 ✅ Likes
 
-✅ Friends
+Friends
 
 Reels
 
