@@ -310,19 +310,19 @@ OPENAI_API_KEY=your_api_key
 
 # Roadmap
 
-✅ Authentication
+Authentication
 
-✅ Posts
+Posts
 
-✅ AI Assistant
+AI Assistant
 
-✅ Comments
+Comments
 
-✅ Likes
+Likes
 
-✅ Friends
+Friends
 
-✅ Reels
+Reels
 
 ---
 
