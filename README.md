@@ -192,7 +192,7 @@ Turn an ordinary post into something amazing.
 
 # Installation
 
-## 1️⃣ Clone Repository
+## Clone Repository
 
 ```bash
 git clone https://github.com/yourusername/social-ai.git
@@ -200,7 +200,7 @@ git clone https://github.com/yourusername/social-ai.git
 
 ---
 
-## 2️⃣ Backend
+## Backend
 
 ```bash
 cd backend
@@ -212,7 +212,7 @@ npm run dev
 
 ---
 
-## 3️⃣ Frontend
+## Frontend
 
 ```bash
 cd frontend
@@ -224,7 +224,7 @@ npm run dev
 
 ---
 
-## 4️⃣ Open Browser
+## Open Browser
 
 ```
   http://localhost:3500
